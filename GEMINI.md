@@ -21,6 +21,11 @@ This application is a generative AI-powered travel assistant structured as a Vue
 - **Node.js**: Vue 3, Vite build tool, Tailwind CSS ecosystem.
 - **Database**: SQLite (local development) and PostgreSQL with pgvector (production deployments).
 
+## Manual Verfication
+You will boot the full application stack in background shell processes
+We will use the browser subagent to navigate to the frontend running on localhost and execute any defined Critical User Journeys (CUJs).
+The browser agent will capture the interactions and we will verify the chat responses correspond correctly to any logic.
+
 
 ## Skills Required
 

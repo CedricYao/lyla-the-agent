@@ -1,7 +1,7 @@
 # Authentication & Authorization
 
 ## Cloud Application Credentials
-- **Local Development environment**: Leverages an explicit `.key.json` file securely downloaded from GCP. This acts as the `GOOGLE_APPLICATION_CREDENTIALS` bridging the local environment to the assigned service account via **`google-auth==2.40.2`**.
+- **Local Development environment**: Leverages Application Default Credentials (ADC) by running `gcloud auth application-default login`. This ensures that the local environment is securely and correctly authenticated to use Vertex AI capabilities and other Google Cloud services, removing the need to manage explicit `.key.json` files.
 - **Production (Cloud Run)**: Relies on native Google Cloud environment-based service roles attached to the compute element for password-less, secure authentication back to Google Generative AI and logging utilities.
 
 ## Best Practice Conventions
